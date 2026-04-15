@@ -1,0 +1,52 @@
+# ==========================================
+# Image Colorization GAN - .gitignore
+# ==========================================
+
+# 1. Project-Specific Folders (Data & Outputs)
+# ------------------------------------------
+# Ignore the datasets (e.g., CIFAR-10 downloads)
+data/
+datasets/
+
+# Ignore the generated outputs, saved models, and CSV logs
+outputs/
+loss_log.csv
+
+# Ignore training log files
+logs/
+*.log
+
+# Ignore standalone generated images/previews
+*.png
+*.jpg
+*.jpeg
+
+# 2. PyTorch & Machine Learning
+# ------------------------------------------
+# Ignore saved model weights and checkpoints globally
+*.pth
+*.pt
+*.ckpt
+
+# 3. Python & Virtual Environments
+# ------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore virtual environments
+venv/
+env/
+.env
+.venv/
+
+# 4. IDEs & OS Files
+# ------------------------------------------
+# VS Code / PyCharm / Jupyter
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
